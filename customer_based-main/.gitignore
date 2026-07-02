@@ -1,0 +1,59 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+
+# IDE specific
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Android specific
+/android/.gradle
+/android/app/build/
+android/local.properties
+
+# iOS specific (if you ever build for iOS)
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+
+# VS Code
+.vscode/
+
+# Others
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Firebase or secrets
+*.keystore
+*.jks
+android/app/google-services.json
+
+# Additional recommended entries
+.env
+.env.*
+*.env.dart
+/coverage/
+.DS_Store
+*.class
+*.pyc
+*.swp
+.atom/
+.buildlog/
+.history/
+.svn/
+/ios/Runner.xcworkspace/xcshareddata/
